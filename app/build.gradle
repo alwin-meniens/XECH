@@ -1,4 +1,4 @@
 plugins { id 'com.android.application' }
 android { namespace 'com.ion.controller'; compileSdk 35
- defaultConfig { applicationId 'com.ion.controller'; minSdk 31; targetSdk 32; versionCode 1; versionName '1.0' }
+ defaultConfig { applicationId 'com.ion.controller'; minSdk 31; targetSdk 32; versionCode 7; versionName '7.0' }
 }
